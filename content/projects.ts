@@ -40,6 +40,66 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "para-po",
+    title: "Para Po — Destination Alarm for Commuters",
+    summary:
+      "An Android destination alarm for jeepney, bus and train commuters in the Philippines. Pick your stop, lock your phone, and it rings like a clock alarm when you're close, with an offline street map of Mega Manila built in.",
+    // One line per paragraph: the detail page renders newlines as line breaks
+    description: `In a jeepney there's no bell and no button: to get off, you call out "Para po!" ("Stop here, please!"). Doze off or ride an unfamiliar route and you miss the moment. Para Po says it for you. You set your stop by searching ("Cubao", "Ayala MRT") or tapping the map, choose how early to be warned (300 m to 2 km), start the trip and put your phone away. Para Po tracks the trip with the screen locked and rings at alarm volume, even on silent, waking the screen with a full-screen alarm that's easy to hit in a moving jeepney.
+
+The hard part is deciding when to ring from rough city GPS. A pure geofence function takes each reading and ignores glitches (poor accuracy, stale or out-of-order readings, impossible speeds). It needs two readings in a row inside the radius before it rings, and it can tell when a fast train skipped past the stop between readings. The design is a map and one card, greys plus a single amber accent, in light and dark mode. Settings checks notification, full-screen alarm and battery permissions and links straight to the right Android setting.
+
+I built Para Po solo, from planning to signed releases. It's a React and TypeScript app wrapped with Capacitor, with small native Java plugins: the alarm (alarm audio stream, crescendo, vibration and a lock-screen full-screen intent) and a reader for the offline map. The map is a Protomaps vector basemap drawn with MapLibre GL JS from one 38 MB PMTiles file stored uncompressed inside the APK. The plugin serves byte ranges to the map because Capacitor's local server can't. The website hosts a browser preview that plays a demo ride down EDSA.`,
+    tags: ["Mobile", "Maps", "Transport"],
+    techStack: [
+      "React",
+      "TypeScript",
+      "Capacitor",
+      "Android",
+      "Java",
+      "MapLibre GL JS",
+      "Protomaps",
+      "PMTiles",
+      "Vite",
+      "Tailwind CSS",
+      "Vitest",
+      "Playwright",
+      "GitHub Actions",
+      "Vercel",
+    ],
+    status: "in-progress",
+    year: 2026,
+    liveUrl: "https://para-po-alpha.vercel.app",
+    githubUrl: "https://github.com/Lorredo/para-po",
+    featured: true,
+    platform: "android",
+    apk: {
+      url: "https://github.com/Lorredo/para-po/releases/download/v1.3.0-android/para-po-1.3.0.apk",
+      version: "1.3.0",
+      size: "45 MB",
+    },
+    screens: [
+      { label: "Plan", src: "/projects/para-po/plan.png" },
+      { label: "Search", src: "/projects/para-po/search.png" },
+      { label: "Set Stop", src: "/projects/para-po/set-stop.png" },
+      { label: "On the Way", src: "/projects/para-po/on-the-way.png" },
+      { label: "Alarm", src: "/projects/para-po/alarm.png" },
+      { label: "Arrived", src: "/projects/para-po/arrived.png" },
+      { label: "Settings", src: "/projects/para-po/settings.png" },
+      { label: "Dark Mode", src: "/projects/para-po/dark-mode.png" },
+    ],
+    highlights: [
+      "Rings with the phone locked: a location foreground service keeps tracking, and the alarm plays on the alarm stream so it sounds even on silent",
+      "Wakes the screen with a full-screen alarm over the lock screen: I'm getting off, or Snooze 1 min",
+      "Glitch-proof geofence: a pure, 100%-test-covered function that filters bad GPS, needs two readings inside the radius, and warns when a fast train may have passed the stop",
+      "Offline street map of Mega Manila built into the APK, read in place by a native plugin as a workaround for a Capacitor range-request bug",
+      "Self-checking setup: flags notification, full-screen alarm and battery settings that would stop it ringing, with a button to each Android setting",
+      "A demo ride down EDSA at up to 50× speed, so the whole flow, including the locked-screen alarm, can be tested from a desk or an emulator",
+      "Tested end to end: ~395 unit tests, Playwright on phone sizes, zero axe accessibility violations in light and dark, and CI that builds the APK on every push",
+      "Signed APK releases on GitHub that install over earlier versions and keep settings",
+    ],
+  },
+  {
     slug: "fintrack",
     title: "FinTrack — Personal Finance for Philippine Pay Cycles",
     summary:
@@ -101,6 +161,50 @@ I designed and built FinTrack end to end as a solo developer, covering UX, mobil
       "Ledger and reporting: multi-wallet transfers with fees, category budgets with atomic rebalancing, and PDF/Excel exports",
       "Security: Google sign-in, rotating JWT refresh tokens, PIN and biometric lock, and encrypted local storage",
       "Platform and data: an Android home-screen widget and 20 versioned PostgreSQL migrations with data backfills",
+    ],
+  },
+  {
+    slug: "portfolio",
+    title: "Developer Portfolio — This Site",
+    summary:
+      "My personal site, built with Next.js: projects with phone-screen galleries and APK downloads, an MDX blog, and a moderated guestbook, contact form, page views and project likes backed by PostgreSQL.",
+    // One line per paragraph: the detail page renders newlines as line breaks
+    description: `This site is where I show my work and write about it. It's a Next.js App Router project in TypeScript, styled with Tailwind CSS and animated with Framer Motion, with light and dark themes and a ⌘K / Ctrl+K command palette for jumping to any page, project or post.
+
+Projects and blog posts are content files, not database rows. Each project is a typed entry in one file that drives its card, detail page, social preview image and sitemap entry. Mobile apps get a phone-frame screenshot gallery with a swipeable, keyboard-friendly lightbox, a demo video, and a direct APK download. The blog is written in MDX with syntax-highlighted code (Shiki), a table of contents, reading time and share links.
+
+The interactive parts run on Next.js route handlers with Prisma and PostgreSQL on Supabase: page and post view counts, project likes, a guestbook where entries only appear once approved, and a contact form and newsletter that send email through Resend. Every form is validated with Zod and rate-limited per IP, and the site still renders if the database is unavailable. GitHub Actions type-checks and lints every pull request and deploys previews of branches to Vercel. A scheduled job queries the database every few days so Supabase's free tier doesn't pause it.`,
+    tags: ["Web", "Full Stack"],
+    techStack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "MDX",
+      "Shiki",
+      "Prisma",
+      "PostgreSQL",
+      "Supabase",
+      "Resend",
+      "Zod",
+      "GitHub Actions",
+      "Vercel",
+    ],
+    status: "in-progress",
+    year: 2026,
+    liveUrl: "https://artemlorredo-portfolio.vercel.app",
+    githubUrl: "https://github.com/Lorredo/portfolio",
+    featured: false,
+    highlights: [
+      "Typed content model: one projects file drives cards, detail pages, per-project social preview images and the sitemap",
+      "Mobile project showcase: phone-frame galleries with a swipe and keyboard lightbox, demo videos and APK download links",
+      "MDX blog with Shiki syntax highlighting, a table of contents, reading time and generated social preview images",
+      "Moderated guestbook: entries are saved as pending and only shown once approved",
+      "Contact form and newsletter through Resend, with Zod validation and per-IP rate limiting on every endpoint",
+      "Page views and project likes in PostgreSQL via Prisma, with the site degrading gracefully when the database is unavailable",
+      "CI on every pull request, preview deployments for branches, and a scheduled keep-alive for the Supabase free tier",
+      "⌘K command palette, light and dark themes, and a hidden Konami-code easter egg",
     ],
   },
 ];
