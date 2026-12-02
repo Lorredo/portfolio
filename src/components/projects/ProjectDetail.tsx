@@ -205,9 +205,9 @@ export default function ProjectDetail({ project, views }: { project: Project; vi
               <div className="rounded-2xl border border-foreground/8 bg-foreground/[0.03] p-5">
                 <SectionLabel>Links</SectionLabel>
                 <div className="flex flex-col gap-2">
-                  {isMobile ? (
-                    <StoreLinks project={project} />
-                  ) : project.liveUrl ? (
+                  {isMobile && <StoreLinks project={project} />}
+                  {/* A mobile app's liveUrl is its web preview */}
+                  {project.liveUrl ? (
                     <a
                       href={project.liveUrl}
                       target="_blank"
@@ -217,10 +217,10 @@ export default function ProjectDetail({ project, views }: { project: Project; vi
                       <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
                         <path d="M5 2H2.5A1.5 1.5 0 0 0 1 3.5v9A1.5 1.5 0 0 0 2.5 14h9A1.5 1.5 0 0 0 13 12.5V10M8 1h6m0 0v6m0-6L7 8" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/>
                       </svg>
-                      Live site
+                      {isMobile ? "Try it in your browser" : "Live site"}
                       <span className="ml-auto text-foreground/25">↗</span>
                     </a>
-                  ) : (
+                  ) : isMobile ? null : (
                     <div className="flex items-center gap-3 rounded-xl border border-foreground/6 px-4 py-3 text-sm text-foreground/25">
                       <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
                         <path d="M5 2H2.5A1.5 1.5 0 0 0 1 3.5v9A1.5 1.5 0 0 0 2.5 14h9A1.5 1.5 0 0 0 13 12.5V10M8 1h6m0 0v6m0-6L7 8" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/>
