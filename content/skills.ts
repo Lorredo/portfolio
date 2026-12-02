@@ -1,6 +1,6 @@
 // Skills shown on the home page (Skills section) and the About page.
-// Only list technologies used in real projects (work projects, FinTrack and
-// this portfolio).
+// Only list technologies used in real projects (work projects, FinTrack,
+// Para Po and this portfolio).
 
 export type SkillGroup = {
   category: string;
@@ -17,12 +17,12 @@ export const skillGroups: SkillGroup[] = [
   {
     category: "Mobile",
     color: "blue",
-    skills: ["Flutter", "Dart", "Provider", "React Native", "Expo", "Firebase Cloud Messaging"],
+    skills: ["Flutter", "Dart", "Provider", "React Native", "Expo", "Capacitor", "Android (Java)", "Firebase Cloud Messaging"],
   },
   {
     category: "Frontend",
     color: "sky",
-    skills: ["TypeScript", "Next.js", "React", "Tailwind CSS", "TanStack Query", "Zustand"],
+    skills: ["TypeScript", "Next.js", "React", "Vite", "Tailwind CSS", "TanStack Query", "Zustand", "MapLibre GL JS"],
   },
   {
     category: "Data & Messaging",

@@ -1,7 +1,9 @@
 // components/sections/TechMarquee.tsx
 // Endless strip of the tech I use. Logos are from Simple Icons (CC0).
 import {
+  siAndroid,
   siApachekafka,
+  siCapacitor,
   siDart,
   siDocker,
   siExpo,
@@ -11,6 +13,7 @@ import {
   siGithubactions,
   siGitlab,
   siGo,
+  siMaplibre,
   siNextdotjs,
   siPostgresql,
   siPython,
@@ -18,6 +21,7 @@ import {
   siRedis,
   siTailwindcss,
   siTypescript,
+  siVite,
   type SimpleIcon,
 } from "simple-icons";
 
@@ -29,9 +33,13 @@ const TECH: { icon: SimpleIcon; label: string }[] = [
   { icon: siDart, label: "Dart" },
   { icon: siReact, label: "React Native" },
   { icon: siExpo, label: "Expo" },
+  { icon: siCapacitor, label: "Capacitor" },
+  { icon: siAndroid, label: "Android" },
   { icon: siTypescript, label: "TypeScript" },
   { icon: siNextdotjs, label: "Next.js" },
+  { icon: siVite, label: "Vite" },
   { icon: siTailwindcss, label: "Tailwind CSS" },
+  { icon: siMaplibre, label: "MapLibre" },
   { icon: siPostgresql, label: "PostgreSQL" },
   { icon: siRedis, label: "Redis" },
   { icon: siApachekafka, label: "Kafka" },
