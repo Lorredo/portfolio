@@ -40,16 +40,16 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "para-po",
-    title: "Para Po — Destination Alarm for Commuters",
+    slug: "gising",
+    title: "Gising — Destination Alarm for Commuters",
     summary:
       "An Android destination alarm for jeepney, bus and train commuters in the Philippines. Pick your stop, lock your phone, and it rings like a clock alarm when you're close, with an offline street map of Mega Manila built in.",
     // One line per paragraph: the detail page renders newlines as line breaks
-    description: `In a jeepney there's no bell and no button: to get off, you call out "Para po!" ("Stop here, please!"). Doze off or ride an unfamiliar route and you miss the moment. Para Po says it for you. You set your stop by searching ("Cubao", "Ayala MRT") or tapping the map, choose how early to be warned (300 m to 2 km), start the trip and put your phone away. Para Po tracks the trip with the screen locked and rings at alarm volume, even on silent, waking the screen with a full-screen alarm that's easy to hit in a moving jeepney.
+    description: `Gising is Filipino for "Wake up!", what a seatmate says when you've dozed off and your stop is coming up. Doze off or ride an unfamiliar route and you miss your stop; Gising wakes you instead. You set your stop by searching ("Cubao", "Ayala MRT") or tapping the map, choose how early to be warned (300 m to 2 km), start the trip and put your phone away. Gising tracks the trip with the screen locked and rings at alarm volume, even on silent, waking the screen with a full-screen alarm that's easy to hit in a moving jeepney.
 
 The hard part is deciding when to ring from rough city GPS. A pure geofence function takes each reading and ignores glitches (poor accuracy, stale or out-of-order readings, impossible speeds). It needs two readings in a row inside the radius before it rings, and it can tell when a fast train skipped past the stop between readings. The design is a map and one card, greys plus a single amber accent, in light and dark mode. Settings checks notification, full-screen alarm and battery permissions and links straight to the right Android setting.
 
-I built Para Po solo, from planning to signed releases. It's a React and TypeScript app wrapped with Capacitor, with small native Java plugins: the alarm (alarm audio stream, crescendo, vibration and a lock-screen full-screen intent) and a reader for the offline map. The map is a Protomaps vector basemap drawn with MapLibre GL JS from one 38 MB PMTiles file stored uncompressed inside the APK. The plugin serves byte ranges to the map because Capacitor's local server can't. The website hosts a browser preview that plays a demo ride down EDSA.`,
+I built Gising solo, from planning to signed releases (it was called Para Po until version 1.4.0). It's a React and TypeScript app wrapped with Capacitor, with small native Java plugins: the alarm (alarm audio stream, crescendo, vibration and a lock-screen full-screen intent) and a reader for the offline map. The map is a Protomaps vector basemap drawn with MapLibre GL JS from one 38 MB PMTiles file stored uncompressed inside the APK. The plugin serves byte ranges to the map because Capacitor's local server can't. The website hosts a browser preview that plays a demo ride down EDSA.`,
     tags: ["Mobile", "Maps", "Transport"],
     techStack: [
       "React",
@@ -74,19 +74,19 @@ I built Para Po solo, from planning to signed releases. It's a React and TypeScr
     featured: true,
     platform: "android",
     apk: {
-      url: "https://github.com/Lorredo/para-po/releases/download/v1.3.0-android/para-po-1.3.0.apk",
-      version: "1.3.0",
+      url: "https://github.com/Lorredo/para-po/releases/download/v1.4.0-android/gising-1.4.0.apk",
+      version: "1.4.0",
       size: "45 MB",
     },
     screens: [
-      { label: "Plan", src: "/projects/para-po/plan.png" },
-      { label: "Search", src: "/projects/para-po/search.png" },
-      { label: "Set Stop", src: "/projects/para-po/set-stop.png" },
-      { label: "On the Way", src: "/projects/para-po/on-the-way.png" },
-      { label: "Alarm", src: "/projects/para-po/alarm.png" },
-      { label: "Arrived", src: "/projects/para-po/arrived.png" },
-      { label: "Settings", src: "/projects/para-po/settings.png" },
-      { label: "Dark Mode", src: "/projects/para-po/dark-mode.png" },
+      { label: "Plan", src: "/projects/gising/plan.png" },
+      { label: "Search", src: "/projects/gising/search.png" },
+      { label: "Set Stop", src: "/projects/gising/set-stop.png" },
+      { label: "On the Way", src: "/projects/gising/on-the-way.png" },
+      { label: "Alarm", src: "/projects/gising/alarm.png" },
+      { label: "Arrived", src: "/projects/gising/arrived.png" },
+      { label: "Settings", src: "/projects/gising/settings.png" },
+      { label: "Dark Mode", src: "/projects/gising/dark-mode.png" },
     ],
     highlights: [
       "Rings with the phone locked: a location foreground service keeps tracking, and the alarm plays on the alarm stream so it sounds even on silent",
