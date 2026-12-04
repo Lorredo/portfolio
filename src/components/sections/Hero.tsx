@@ -352,7 +352,8 @@ export default function Hero() {
           >
             I build backend services, REST APIs, and mobile apps — from the database
             to the interface. Currently a developer at Bakawan Data Analytics, and building
-            FinTrack, a personal finance app for Philippine pay cycles.
+            FinTrack, a personal finance app for Philippine pay cycles, and Gising, an alarm
+            that wakes commuters before their stop.
           </motion.p>
 
           {/* CTAs */}

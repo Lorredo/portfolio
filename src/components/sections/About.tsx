@@ -126,7 +126,11 @@ export default function About() {
               <Link href="/projects/fintrack" className="text-foreground underline decoration-foreground/25 underline-offset-4 transition-colors hover:decoration-foreground/70">
                 FinTrack
               </Link>
-              , a personal finance app with a React Native client and a Go API.
+              , a personal finance app with a React Native client and a Go API, and{" "}
+              <Link href="/projects/gising" className="text-foreground underline decoration-foreground/25 underline-offset-4 transition-colors hover:decoration-foreground/70">
+                Gising
+              </Link>
+              , an Android alarm that wakes jeepney, bus and train commuters before their stop.
             </p>
           </div>
         </FadeIn>
@@ -223,6 +227,7 @@ export default function About() {
             <ul className="flex flex-col gap-2 text-sm text-foreground/55">
               <li>🏢 Working as Application/Software Developer at Bakawan Data Analytics Inc.</li>
               <li>📱 Building FinTrack, a personal finance app for Android and iOS</li>
+              <li>⏰ Building Gising, a destination alarm for commuters</li>
               <li>🌱 Learning Agentic AI</li>
               <li>📝 Writing about full stack development on this blog</li>
               <li>🔍 Open to interesting freelance projects</li>
