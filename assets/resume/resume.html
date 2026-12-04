@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Artemio III Lorredo — Resume</title>
+<!-- Source of public/resume.pdf. Print it to PDF with Chromium (Letter, CSS page size) and keep it to one page. -->
+<style>
+  @page { size: Letter; margin: 0.36in 0.5in; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 9.3pt; line-height: 1.22; color: #000; }
+  h1 { font-size: 18pt; font-weight: normal; margin: 0 0 4pt; padding-bottom: 3pt; border-bottom: 2.5px solid #a6a6a6; }
+  .contact { margin: 0 0 6pt; }
+  h2 { font-size: 12pt; font-weight: normal; margin: 7pt 0 4pt; padding-bottom: 3pt; border-bottom: 2.5px solid #a6a6a6; }
+  p { margin: 0; }
+  .role { margin-top: 4pt; }
+  .role strong, .proj strong { font-weight: normal; }
+  .head { font-weight: bold; }
+  ul { margin: 2pt 0 0; padding-left: 16pt; }
+  li { margin: 0 0 0.5pt; }
+  .proj { margin-top: 4pt; }
+  .proj ul { padding-left: 22pt; }
+  .meta { font-weight: normal; }
+</style>
+</head>
+<body>
+  <h1>Artemio III Lorredo</h1>
+  <p class="contact">+639455781374 | lorredoartemioiii@gmail.com | Macalelon, Quezon</p>
+
+  <h2>Summary</h2>
+  <p>Full-Stack Developer with hands-on experience building web and mobile applications, REST APIs, and database-driven systems. Proficient in Go, Python, Flutter, React Native, and PostgreSQL, with experience in API integration, authentication, and backend development. Focused on delivering secure, reliable, and maintainable software solutions.</p>
+
+  <h2>Experience</h2>
+  <div class="role">
+    <p class="head">Bakawan Data Analytics Inc. | San Pablo City, Laguna</p>
+    <p class="head">Application/Software Developer | 08/2025 - Present</p>
+    <ul>
+      <li>Develop and maintain backend services and REST APIs using Go, Python, and FastAPI.</li>
+      <li>Build and enhance web and mobile applications using Flutter and React Native.</li>
+      <li>Design and manage PostgreSQL databases and optimize SQL queries.</li>
+      <li>Implement authentication, role-based access control (RBAC), and secure API integrations.</li>
+      <li>Leverage AI-assisted development tools, including Claude Code and Google Antigravity, to support coding, debugging, and development workflows.</li>
+      <li>Troubleshoot software issues, maintain existing systems, and improve application reliability.</li>
+    </ul>
+  </div>
+  <div class="role">
+    <p class="head">FDS Asya Philippines | San Pablo City, Laguna</p>
+    <p class="head">Intern | 02/2025 - 05/2025</p>
+    <ul>
+      <li>Gained exposure to Business Relationship Management, Project Management, Technical Support, Quality Assurance, and Software Development.</li>
+      <li>Collaborated with team members to plan and develop feasible system solutions addressing identified needs and requirements.</li>
+      <li>Presented proposed systems and project concepts to demonstrate their functionality, feasibility, and business value.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <p class="head">Laguna State Polytechnic University | San Pablo City, Laguna</p>
+  <p class="head">Bachelor of Science in Information Technology | 06/2026</p>
+  <p>Magna Cum Laude</p>
+
+  <h2>Skills</h2>
+  <p>Golang, Python, PostgreSQL, Flutter, React Native, Git, Firebase, Postman, Claude Code, API Integration, Authentication, RBAC, Debugging, System Maintenance, Communication, Problem-Solving, Team Collaboration, Adaptability, Time Management, Typescript, Docker, FastAPI</p>
+
+  <h2>Projects</h2>
+  <div class="proj">
+    <p><span class="head">FinTrack — Personal Finance App for Philippine Pay Cycles</span> | 07/2026 – Present · React Native, Expo, TypeScript, Go (Fiber), PostgreSQL (Neon), Docker · github.com/Lorredo/fintrack</p>
+    <ul>
+      <li>Built a cross-platform personal finance app solo, from UX design to mobile, backend, database and deployment; shipped 12 Android releases (latest v1.8.2).</li>
+      <li>Developed a payday-aware "Safe to Spend" daily limit that moves paydays falling on weekends and Philippine holidays and is capped at real wallet balances, plus a pay period history comparing each past payday with its plan.</li>
+      <li>Designed offline-first sync using an encrypted outbox and client-generated IDs for ordered, idempotent retries; added on-device receipt scanning with Google ML Kit for GCash, Maya and bank screenshots.</li>
+      <li>Built a layered Go REST API with JWT refresh-token rotation, integration tests and 20 versioned PostgreSQL migrations with data backfills, deployed with Docker on Render.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <p><span class="head">Gising — Destination Alarm App for Commuters</span> | 11/2026 – Present · React, TypeScript, Capacitor, Android (Java), MapLibre GL JS, Vitest, Playwright · github.com/Lorredo/gising</p>
+    <ul>
+      <li>Built an Android app solo that tracks a jeepney, bus or train trip with the screen locked and rings at alarm volume, even on silent, waking the phone with a full-screen alarm; released as a signed APK (v1.4.0).</li>
+      <li>Wrote a pure, 100%-test-covered geofence that filters GPS glitches and detects when a fast train passed the stop between readings; ~395 unit tests, Playwright end-to-end and axe accessibility checks run in CI.</li>
+      <li>Bundled an offline street map of Mega Manila (38 MB PMTiles) in the APK, read by a native Java plugin that works around a Capacitor range-request bug.</li>
+    </ul>
+  </div>
+
+  <h2>Certificates</h2>
+  <p>Certified IT Service Management Professional, IBM SkillsBuild User Experience Design Fundamentals</p>
+</body>
+</html>
