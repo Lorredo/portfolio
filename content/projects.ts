@@ -47,7 +47,7 @@ export const projects: Project[] = [
     // One line per paragraph: the detail page renders newlines as line breaks
     description: `Gising is Filipino for "Wake up!", what a seatmate says when you've dozed off and your stop is coming up. Doze off or ride an unfamiliar route and you miss your stop; Gising wakes you instead. You set your stop by searching ("Cubao", "Ayala MRT") or tapping the map, choose how early to be warned (300 m to 2 km), start the trip and put your phone away. Gising tracks the trip with the screen locked and rings at alarm volume, even on silent, waking the screen with a full-screen alarm that's easy to hit in a moving jeepney.
 
-The hard part is deciding when to ring from rough city GPS. A pure geofence function takes each reading and ignores glitches (poor accuracy, stale or out-of-order readings, impossible speeds). It needs two readings in a row inside the radius before it rings, and it can tell when a fast train skipped past the stop between readings. The design is a map and one card, greys plus a single amber accent, in light and dark mode. Settings checks notification, full-screen alarm and battery permissions and links straight to the right Android setting.
+The hard part is deciding when to ring from rough city GPS. A pure geofence function takes each reading and ignores glitches (poor accuracy, stale or out-of-order readings, impossible speeds). It needs two readings in a row inside the radius before it rings, and it can tell when a fast train skipped past the stop between readings. Because a real phone puts its CPU to sleep with the screen off, Gising holds a wake lock during a trip, and a simple native stop check on the same GPS readings rings the alarm even if the WebView is asleep. I proved it on an emulator by freezing the WebView's process with the screen off. The design is a map and one card, greys plus a single amber accent, in light and dark mode. Settings checks notification, full-screen alarm and battery permissions and links straight to the right Android setting.
 
 I built Gising solo, from planning to signed releases (it was called Para Po until version 1.4.0). It's a React and TypeScript app wrapped with Capacitor, with small native Java plugins: the alarm (alarm audio stream, crescendo, vibration and a lock-screen full-screen intent) and a reader for the offline map. The map is a Protomaps vector basemap drawn with MapLibre GL JS from one 38 MB PMTiles file stored uncompressed inside the APK. The plugin serves byte ranges to the map because Capacitor's local server can't. The website hosts a browser preview that plays a demo ride down EDSA.`,
     tags: ["Mobile", "Maps", "Transport"],
@@ -74,8 +74,8 @@ I built Gising solo, from planning to signed releases (it was called Para Po unt
     featured: true,
     platform: "android",
     apk: {
-      url: "https://github.com/Lorredo/gising/releases/download/v1.4.0-android/gising-1.4.0.apk",
-      version: "1.4.0",
+      url: "https://github.com/Lorredo/gising/releases/download/v1.4.1-android/gising-1.4.1.apk",
+      version: "1.4.1",
       size: "45 MB",
     },
     screens: [
