@@ -105,7 +105,7 @@ I built Gising solo, from planning to signed releases (it was called Para Po unt
     summary:
       "A cross-platform personal finance app built for Philippine pay cycles, with payday-based spending limits, bill tracking, on-device receipt scanning and offline-first sync.",
     // One line per paragraph: the detail page renders newlines as line breaks
-    description: `FinTrack is a cross-platform personal finance app designed around the semi-monthly pay cycle common in the Philippines. Users track income, expenses and transfers across e-wallets and bank accounts such as GCash and Maya. Its core feature, Safe to Spend, calculates a daily spending limit until the next payday (the 15th or 30th, or the working day before when it falls on a weekend or Philippine holiday) from expected salary and allowances, net of upcoming bills, savings and spending to date, and never above the actual wallet balance.
+    description: `FinTrack is a cross-platform personal finance app designed around the semi-monthly pay cycle common in the Philippines. Users track income, expenses and transfers across e-wallets and bank accounts such as GCash and Maya. Its core feature, Safe to Spend, calculates a daily spending limit until the next payday (the 15th or 30th, or the working day before when it falls on a weekend or Philippine holiday) from expected salary and allowances, net of upcoming bills, savings and spending to date, and never above the actual wallet balance. Each day's amount is set at the start of the day, and the app tracks what's been spent today against it, rolling any unspent money over to the remaining days.
 
 Beyond day-to-day tracking, the app manages recurring bills with reminders, one-tap payday income recording (including pay that arrives early), a pay period history that compares each payday with its plan, personal loans (utang) and rotating savings groups (paluwagan), category budgets, and PDF/Excel reporting. Receipts from GCash, Maya or banking apps are read on-device with Google ML Kit to pre-fill transactions, and an offline-first design lets users keep recording without a connection, with changes synced automatically once they're back online.
 
@@ -134,8 +134,8 @@ I designed and built FinTrack end to end as a solo developer, covering UX, mobil
     coverImage: "/projects/fintrack/cover.png",
     platform: "cross-platform",
     apk: {
-      url: "https://github.com/Lorredo/fintrack/releases/download/v1.8.2/fintrack-1.8.2-release.apk",
-      version: "1.8.2",
+      url: "https://github.com/Lorredo/fintrack/releases/download/v1.9.0/fintrack-1.9.0-release.apk",
+      version: "1.9.0",
       size: "47 MB",
     },
     demoVideo: "/projects/fintrack/demo.mp4",
@@ -154,6 +154,7 @@ I designed and built FinTrack end to end as a solo developer, covering UX, mobil
     ],
     highlights: [
       "Payday-aware budgeting: a daily Safe to Spend limit until the next payday, which moves for weekends and Philippine holidays, planned from salary and allowances and capped at real wallet balances",
+      "Daily spending tracker: today's amount fixed at the start of the day, with spent and left today shown as a progress bar; overspending lowers the days after, and unspent money rolls over",
       "Pay period history: each past payday compared with its plan (received, bills, savings and spending), worked out from existing transactions with each period's plan saved",
       "Offline-first sync: an encrypted outbox replays changes in order, and client-generated IDs make retries idempotent",
       "On-device receipt scanning: ML Kit turns GCash, Maya and bank screenshots into transactions",
